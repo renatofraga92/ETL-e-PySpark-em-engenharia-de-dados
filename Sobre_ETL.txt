@@ -1,0 +1,37 @@
+ETL é um acrônimo para Extract, Transform, Load (Extrair, Transformar, Carregar). É um processo fundamental em engenharia de dados que descreve o fluxo de mover dados de uma ou mais fontes para um destino, onde podem ser analisados.
+
+Extração (Extract): O primeiro passo é coletar os dados de suas fontes. As fontes podem ser variadas: arquivos CSV, bancos de dados SQL, APIs, etc. Nesta etapa, a principal preocupação é acessar e extrair os dados brutos de forma eficiente.
+
+Transformação (Transform): Esta é a etapa mais crítica. Os dados brutos são processados e limpos para que se tornem úteis e consistentes. As transformações podem incluir:
+
+Limpeza de dados (remover nulos, tratar valores ausentes).
+
+Formatação (converter tipos de dados, padronizar formatos de data).
+
+Agregação e enriquecimento (combinar dados de diferentes fontes, criar novas colunas).
+
+Filtragem (remover dados irrelevantes).
+
+Carga (Load): Os dados transformados são então carregados no destino final. Este destino pode ser um data warehouse, um banco de dados analítico ou um sistema de relatórios, como o Power BI que você mencionou ter experiência.
+
+Por que PySpark para um pipeline?
+O PySpark é a API Python para o Apache Spark, um motor de processamento unificado para análise de dados em larga escala. Ele é ideal para este projeto por várias razões:
+
+Processamento Distribuído: O Spark distribui o processamento em múltiplos nós de um cluster, permitindo lidar com grandes volumes de dados (Big Data) de forma muito mais rápida que o Pandas, que opera em uma única máquina. Isso demonstra uma habilidade de ponta em engenharia de dados.
+
+Performance: Ele processa os dados em memória, o que o torna extremamente rápido.
+
+Versatilidade: Pode se conectar a uma variedade de fontes de dados e suporta transformações complexas.
+
+Embora o Pandas seja ótimo para conjuntos de dados menores, usar o PySpark para simular um cenário de Big Data em seu portfólio demonstra que você está preparado para desafios em escala corporativa.
+
+KPIs (Key Performance Indicators)
+KPIs são métricas usadas para medir o desempenho de um negócio. No nosso projeto, podemos simular KPIs de vendas, como:
+
+Total de Vendas Mensais: Soma da receita por mês.
+
+Ticket Médio: Receita total dividida pelo número de transações.
+
+Top 10 Clientes: Clientes que geraram a maior receita.
+
+Vendas por Região/Produto: Vendas agrupadas por categoria.
